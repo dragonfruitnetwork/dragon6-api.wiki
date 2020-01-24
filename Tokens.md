@@ -1,6 +1,8 @@
 ## Overview
 Ubisoft uses a Ticketing system as an access code for accessing user information. This is good as we can have a server with a Ubisoft login to get the tickets and distribute them to clients for use, without worrying about anyone decompiling the source to get your credentials. In Dragon6, we refer to the ticket and token as the same thing, but when a token is requested, the function will only want the string, not the whole class. This means it is compatible with your own system.
 
+Dragon6 can do the above in 2 lines of code. Scroll to the bottom to see how...
+
 ## To get a Token
 Send a POST Request to `https://public-ubiservices.ubi.com/v3/profiles/sessions` with:
 
@@ -47,7 +49,7 @@ This gets a token:
 ```
 using DragonFruit.Six.API.Helpers;
 
-Token.SetCredentials("user@example.com", "password123"); //this login is statc - it will remain unchanged until recalled
+Token.SetCredentials("user@example.com", "password123"); //this login is static - it will remain unchanged until recalled
 var token = await Token.GetToken();
 
 //when a token is requested, pass the ticket (token.Ticket)
