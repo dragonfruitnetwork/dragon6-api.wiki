@@ -14,8 +14,7 @@ All that is needed to get these stats is the `AccountInfo` and a valid `token` s
 ```
 using DragonFruit.Six.API;
 
-//get token
-
-var userStats = await GeneralStats.GetStats(account, token);
+//use your custom Dragon6Client
+var userStats = d6Client.GetStats(account, token);
 
 ```
