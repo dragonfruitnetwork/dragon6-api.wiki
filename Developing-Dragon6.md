@@ -1,13 +1,15 @@
 We want to make Dragon6 accessible to all. This means accommodating for **all** platforms and regions where possible.
 
-Each class (for stats) needs to have a minimum of these 3 functions:
+The structure is as follows:
 
-| Method | Params | Returns | Summary |
-|----------|--------------------------|----------------------|-------------------------------------------------------------------------------------------|
-| GetAsync | IEnumerable<AccountInfo> | IAsyncEnumerable<T> | Needs to be independent from any other function in the class |
-| Get | AccountInfo | Task<T> | Runs Get(new[] { account }) and returns first element |
-| Get | IEnumerable<AccountInfo> | Task<IEnumerable<T>> | Creates a list of T, await foreaches GetAsync(), adds to list and returns list once done. |
+| File                       | Folder              | Summary                                                                                                                 |
+|----------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------|
+| AccountInfo.cs             | /Data               | Base Model, should have custom `JsonProperty` attributes                                                                |
+| AccountInfoDeserializer.cs | /Data/Deserializers | [Static] Extension method for converting `JObject` to the `AccountInfo` class                                           |
+| AccountInfoRequest.cs      | /Data/Requests      | Class for creating the request. Must inherit `UbiApiRequest`, `PlatformSpecificRequest` or `BasicStatsRequest`          |
+| AccountInfoExtensions.cs   | /Data/Extensions    | [Static] Extension method for creating the request, performing it with `this Dragon6Client client` and deserializing it |
+| Accounts.cs                | /Data/Strings       | [Static] `public static readonly string`s containing the official server JSON keys. Used by the Deserializer            |
 
-When testing, make sure the classes have code coverage in the `DragonFruit.Six.API.Tests` project. They should test all platforms, if possible, and test the `Get` function where a single `AccountInfo` is passed and the `TestData.TestAccounts` as well. The `GetAsync` function should **not** need to be tested, as the `Get` functions should be calling them anyway.
+When testing, make sure the classes have code coverage in the `DragonFruit.Six.API.Tests` project. They should test all platforms. The extension method should be tested against one and multiple accounts during the tests.
 
 If possible, the code should follow the ReSharper config file at the base directory.
