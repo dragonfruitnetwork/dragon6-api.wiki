@@ -41,10 +41,10 @@ These are the same as the Account Info Lookup, with the addition with ones we **
 
 This gets a token:
 ```
-using DragonFruit.Six.API.Helpers;
+using DragonFruit.Six.API.Clients;
 
 var client = new UbisoftAuthClient("user@example.com", "password123"); //this login is static
 var token = await client.GetToken();
 
-//store this token where the custom implementation of `Dragon6Client` can get it
+//store this token where the custom implementation of `Dragon6Client` can get it and regenerate it if it expires
 ```
