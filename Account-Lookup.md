@@ -26,7 +26,7 @@ This example searches for a PC user by their username:
 - The function will ignore any element that fails to lookup (i.e. if you search for a user that doesn't exist you'll either get an error (on a single account lookup) or an empty list if you passed a list of queries
 
 ```
-//get token...
-var userInfo = await AccountInfo.GetUser(Platforms.PC, LookupMethod.Name, "Curry.", token);
+//create your own implementation of `Dragon6Client`, create an instance and use the extension method
+var userInfo = d6Client.GetUser(Platforms.PC, LookupMethod.Name, "Curry.", token);
 ```
 
