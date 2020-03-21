@@ -40,18 +40,11 @@ These are the same as the Account Info Lookup, with the addition with ones we **
 ### In Dragon6
 
 This gets a token:
-
-- The Token class is under `DragonFruit.Six.API.Helpers`.
-- Set the login with `Token.SetCredentials("user@example.com", "password123");`
-- Run `await Token.GetToken()`
-- The function will either return a Token class with all the data you need or fail and throw an exception, likely because the login was either not set or was incorrect.
-
 ```
 using DragonFruit.Six.API.Helpers;
 
-Token.SetCredentials("user@example.com", "password123"); //this login is static - it will remain unchanged until recalled
-var token = await Token.GetToken();
+var client = new UbisoftAuthClient("user@example.com", "password123"); //this login is static
+var token = await client.GetToken();
 
-//when a token is requested, pass the ticket (token.Ticket)
-//save the token somewhere and use this one if the expiry is more than 10 mins out.
+//store this token where the custom implementation of `Dragon6Client` can get it
 ```
