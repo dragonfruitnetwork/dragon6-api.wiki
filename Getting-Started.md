@@ -90,6 +90,7 @@ namespace DragonFruit.Six.API.Demo
     {
 
         internal static StatsClient Client = new StatsClient(); //create your client
+
         private static async Task Main(string[] args)
         {
             using var operatorInformationTask = Task.Run(() => Client.GetOperatorInfo()); //store this in memory to get operator stats
