@@ -88,21 +88,22 @@ namespace DragonFruit.Six.API.Demo
 {
     internal static class Program
     {
+
+        internal static StatsClient Client = new StatsClient(); //create your client
         private static async Task Main(string[] args)
         {
-            var d6Client = new StatsClient(); //create your client
-            using var operatorInformationTask = Task.Run(() => d6Client.GetOperatorInfo()); //store this in memory to get operator stats
+            using var operatorInformationTask = Task.Run(() => Client.GetOperatorInfo()); //store this in memory to get operator stats
 
-            var playerInfo = d6Client.GetUser(Platform.PC, LookupMethod.UserId, "14c01250-ef26-4a32-92ba-e04aa557d619"); //lookup a user
+            var playerInfo = Client.GetUser(Platform.PC, LookupMethod.UserId, "14c01250-ef26-4a32-92ba-e04aa557d619"); //lookup a user
 
-            var level = d6Client.GetLevel(playerInfo); //lookup a player's level info
-            var loginInfo = d6Client.GetLoginInfo(playerInfo); //lookup the last time a user logged into the game
+            var level = Client.GetLevel(playerInfo); //lookup a player's level info
+            var loginInfo = Client.GetLoginInfo(playerInfo); //lookup the last time a user logged into the game
 
-            var seasonStats = d6Client.GetSeasonStats(playerInfo, "EMEA"); //get a user's ranked stats for the region (and optionally the season id)
+            var seasonStats = Client.GetSeasonStats(playerInfo, "EMEA"); //get a user's ranked stats for the region (and optionally the season id)
 
-            var generalStats = d6Client.GetStats(playerInfo); //get a user's general stats (overall kd, wl, etc.)
-            var opStats = d6Client.GetOperatorStats(playerInfo, await operatorInformationTask); //get a user's operator stats (using that operator info file we got on the second line)
-            var weapons = d6Client.GetWeaponStats(playerInfo); //get the player's weapon-specific stats
+            var generalStats = Client.GetStats(playerInfo); //get a user's general stats (overall kd, wl, etc.)
+            var opStats = Client.GetOperatorStats(playerInfo, await operatorInformationTask); //get a user's operator stats (using that operator info file we got on the second line)
+            var weapons = Client.GetWeaponStats(playerInfo); //get the player's weapon-specific stats
 
             var stats = new JObject
             {
