@@ -1,6 +1,6 @@
 You want to make an app that uses Ubisoft's API? Great! We'll guide you through the process below.
 
-> Applies to Dragon6.API version 2020.0730.4-beta and higher
+> Applies to Dragon6.API version 2020.0730.9-beta and higher
 
 ### Create a project and add Dragon6
 
