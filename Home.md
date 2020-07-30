@@ -1,7 +1,7 @@
 ## I want to get started. How do I go about it?
 See the getting started page [here](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Getting-Started)
 
-## What does Dragon6 do? Give me a minimal description of what to do (expert's guide)
+## What does Dragon6 do? Give me a minimal description of what to do
 Dragon6 API takes the complication of Ubisoft's stats system and strips it down into an easy to follow sequence of events
 
 1. Create your own inheritance of `Dragon6Client` with an override for getting the token (see [StatsClient.cs](https://github.com/dragonfruitnetwork/Dragon6-Server/blob/master/DragonFruit.Six.Web/Services/StatsClient.cs)) - this should be preserved as a single instance for the lifetime of the process (using it as a `Singleton` service in dependency injection or as a static variable is the best way to do this)
