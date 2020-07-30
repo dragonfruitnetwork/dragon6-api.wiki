@@ -57,7 +57,7 @@ namespace DragonFruit.Six.Web.Services
             // store logins somewhere that is NOT in the code (this will lookup ubi_user and ubi_password in the user env vars on windows)
             var username = Environment.GetEnvironmentVariable("ubi_user", EnvironmentVariableTarget.User);
             var password = Environment.GetEnvironmentVariable("ubi_password", EnvironmentVariableTarget.User);
-            var newToken = d6Client.GetToken(username, password);
+            var newToken = d6Client.GetUbiToken(username, password);
 
             // write new token to disk async (non-blocking)
             _ = Task.Run(() => FileServices.WriteFile(_tokenFile, newToken));
