@@ -1,5 +1,5 @@
 ## I want to get started. How do I go about it?
-See the gettings started page [here](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Getting-Started)
+See the getting started page [here](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Getting-Started)
 
 ## What does Dragon6 do? Give me a minimal description of what to do (expert's guide)
 Dragon6 API takes the complication of Ubisoft's stats system and strips it down into an easy to follow sequence of events
