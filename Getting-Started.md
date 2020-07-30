@@ -9,7 +9,7 @@ You want to make an app that uses Ubisoft's API? Great! We'll guide you through 
 3. (On Visual Studio, click Browse first) then type into the search box `Dragon6.API`
 4. Select the one by DragonFruit Network and click the plus button/install button that shows.
 
-### Create your `UbisoftClient`
+### Create your `StatsClient`
 
 In order to access the stats, we need to create a `HttpClient` that can inject the correct headers to get the stats. Fortunately we've done most of the heavy lifting - all you need to do is write a single function to store a key generated from your account info.
 
@@ -69,12 +69,12 @@ namespace DragonFruit.Six.Web.Services
 }
 ```
 
-4. Create a new `StatsClient` and store it somewhere accessible by all parts of your code. You should only create one of these for the lifetime of your app, so it should be `static` or dependency-injected by `services.AddSingleton<StatsClient>();`.
-5. In the code you want to access your app, access the d6Client and invoke one of the many extensions listed on the readme:
-```c#
-// Dragon6 API Copyright 2020 DragonFruit Network <inbox@dragonfruit.network>
-// Licensed under Apache-2. Please refer to the LICENSE file for more info
+### Store a single copy of your `StatsClient`
+Create a new `StatsClient` and store it somewhere accessible by all parts of your code. You should only create one of these for the lifetime of your app, so it should be `static` or dependency-injected by `services.AddSingleton<StatsClient>();`.
 
+### Use your `StatsClient` instance
+In the code you want to access your app, access the `StatsClient` instance and invoke one of the many extensions listed on the readme:
+```c#
 using System;
 using System.Threading.Tasks;
 using DragonFruit.Six.API.Data.Extensions;
