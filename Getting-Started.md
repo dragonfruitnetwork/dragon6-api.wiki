@@ -1,13 +1,13 @@
 You want to make an app that uses Ubisoft's API? Great! We'll guide you through the process below.
 
-> Applies to Dragon6.API version 2020.0730.9-beta and higher
+> Applies to Dragon6.API version **2020.0730.9-beta** and higher
 
 ### Create a project and add Dragon6
 
 1. If you haven't already, create a c# project in Visual Studio, Rider or whatever IDE you're using that targets .NET Core 3.1 or higher.
 2. Once you've created it, right click the project in the Solution explorer and click `Manage Nuget Packages`
 3. (On Visual Studio, click Browse first) then type into the search box `Dragon6.API`
-4. Select the one by DragonFruit Network and click the plus button/install button that shows.
+4. Select the one by DragonFruit Network and click the plus button/install button that shows. **Make sure the version you're installing is equal to or higher than the version stated above** - if it isn't check the enable prerelease versions to get the rest
 
 ### Create your `StatsClient`
 
