@@ -27,6 +27,6 @@ This example searches for a PC user by their username:
 
 ```
 //create your own implementation of `Dragon6Client`, create an instance and use the extension method
-var userInfo = d6Client.GetUser(Platforms.PC, LookupMethod.Name, "Curry.", token);
+var userInfo = d6Client.GetUser(Platforms.PC, LookupMethod.Name, "Curry.");
 ```
 
