@@ -95,7 +95,8 @@ namespace DragonFruit.Six.API.Demo
         {
             using var operatorInformationTask = Task.Run(() => Client.GetOperatorInfo()); //store this in memory to get operator stats
 
-            var playerInfo = Client.GetUser(Platform.PC, LookupMethod.UserId, "14c01250-ef26-4a32-92ba-e04aa557d619"); //lookup a user
+            var playerInfo = Client.GetUser(Platform.PC, LookupMethod.UserId, "14c01250-ef26-4a32-92ba-e04aa557d619"); //lookup a user (by ubisoft id)
+            // var playerInfo = Client.GetUser(Platforms.PC, LookupMethod.Name, "PaPa.Curry"); //or by name
 
             var level = Client.GetLevel(playerInfo); //lookup a player's level info
             var loginInfo = Client.GetLoginInfo(playerInfo); //lookup the last time a user logged into the game
