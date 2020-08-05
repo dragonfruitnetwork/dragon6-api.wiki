@@ -5,7 +5,7 @@
 
 ### API Components
 
-- [Tokens](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Dragon6Client)
+- [Tokens/`Dragon6Client`](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Creating-a-Dragon6Client)
 - [User Lookup]()
 - [User Last Seen]()
 - [General Stats]()
