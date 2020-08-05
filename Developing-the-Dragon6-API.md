@@ -12,4 +12,4 @@ The structure is as follows:
 
 When testing, make sure the classes have code coverage in the `DragonFruit.Six.API.Tests` project. They should test all platforms. The extension method should be tested against one and multiple accounts during the tests.
 
-If possible, the code should follow the ReSharper config file at the base directory.
+The code should follow the ReSharper config file at the base directory. When making a PR, the GitHub action will tell you what parts fail the check.
