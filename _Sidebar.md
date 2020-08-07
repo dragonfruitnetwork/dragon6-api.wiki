@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/dragonfruitnetwork/Dragon6-API/wiki)
 - [Getting Started](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Getting-Started)
+- [Updating/Versioning](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Updating-the-API-(Versioning))
 
 ### API Components
 
