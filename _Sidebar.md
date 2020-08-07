@@ -9,7 +9,7 @@
 - [User Lookup](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/User-Lookup)
 - [User Last Seen](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/User-Session-Info)
 - [General Stats](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/General-Stats)
-- [Ranked Stats]()
+- [Ranked Stats](https://github.com/dragonfruitnetwork/Dragon6-API/wiki/Ranked-Stats)
 - [Operator Stats]()
 
 ### Development
