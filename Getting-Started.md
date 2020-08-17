@@ -26,7 +26,7 @@ using DragonFruit.Common.Data.Services;
 using DragonFruit.Six.API;
 using DragonFruit.Six.API.Data;
 using DragonFruit.Six.API.Data.Tokens;
-using DragonFruit.Six.API.Extensions;
+using DragonFruit.Six.API.Data.Extensions;
 
 namespace DragonFruit.Six.Web.Services
 {
