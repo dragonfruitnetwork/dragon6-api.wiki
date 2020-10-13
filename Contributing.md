@@ -1,6 +1,6 @@
-We want to make Dragon6 accessible to all. This means accommodating for **all** platforms and regions where possible.
+We want to make Dragon6 easy to use as Ubisoft don't disclose 99.5% of the information we have access to. This means creating a code structure anyone can look at and understand.
 
-The structure is as follows:
+The aforementioned structure is as follows:
 
 | File                       | Folder              | Summary                                                                                                                 |
 |----------------------------|---------------------|-------------------------------------------------------------------------------------------------------------------------|
@@ -12,4 +12,4 @@ The structure is as follows:
 
 When testing, make sure the classes have code coverage in the `DragonFruit.Six.API.Tests` project. They should test all platforms. The extension method should be tested against one and multiple accounts during the tests.
 
-The code should follow the ReSharper config file at the base directory. When making a PR, the GitHub action will tell you what parts fail the check.
+The code should follow the ReSharper config file at the base directory. When making a PR, GitHub Actions will tell you what parts fail and why.
