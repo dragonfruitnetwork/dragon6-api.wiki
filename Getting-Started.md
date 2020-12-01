@@ -15,7 +15,7 @@ In order to access the stats, we need to create a `HttpClient` that can inject t
 
 1. In your project, create a new folder called `Clients`, we'll be using this for storing all the clients we might need.
 2. Create a new file (class) inside the folder called `StatsClient.cs`
-3. Replace the file contents as shown below (change the namespace to what your's was originally):
+3. Replace the file contents as shown below (change the namespace to what yours was originally):
 
 ```c#
 using System;
@@ -54,9 +54,9 @@ namespace DragonFruit.Six.Web.Services
                     return token;
             }
 
-            // store logins somewhere that is NOT in the code (this will lookup ubi_user and ubi_password in the user env vars on windows)
-            var username = Environment.GetEnvironmentVariable("ubi_user", EnvironmentVariableTarget.User);
-            var password = Environment.GetEnvironmentVariable("ubi_password", EnvironmentVariableTarget.User);
+            // store logins somewhere that is NOT in the code
+            var username = "username";
+            var password = "password";
             var newToken = this.GetUbiToken(username, password);
 
             // write new token to disk async (non-blocking)
@@ -88,7 +88,6 @@ namespace DragonFruit.Six.API.Demo
 {
     internal static class Program
     {
-
         internal static StatsClient Client = new StatsClient(); //create your client
 
         private static async Task Main(string[] args)
