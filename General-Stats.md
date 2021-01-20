@@ -14,6 +14,6 @@ private string DisplayTotalKillsFor(AccountInfo account)
 {
     //todo use a caching system to get all the stats once demanded after 10 mins?
     var stats = d6Client.GetStats(account);
-    return $"{account.Name} has {stats.Overall.Kills:n0}";
+    return $"{account.Name} has {stats.Overall.Kills:n0} kills";
 }
 ```
