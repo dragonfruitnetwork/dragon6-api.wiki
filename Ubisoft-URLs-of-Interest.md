@@ -1,0 +1,1 @@
+[https://ubistatic-a.akamaihd.net/0058/prod/assets/data/statistics.definitions.eb165e13.json](https://ubistatic-a.akamaihd.net/0058/prod/assets/data/statistics.definitions.eb165e13.json) - a collection of stats keys used in the classic api
